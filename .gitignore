@@ -1,0 +1,14 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter & model artifacts
+.ipynb_checkpoints/
+catboost_info/
+
+# OS files
+.DS_Store
+Thumbs.db
